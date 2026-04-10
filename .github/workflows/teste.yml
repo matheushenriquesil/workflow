@@ -1,0 +1,11 @@
+name: teste simples
+
+on: [push]
+
+jobs:
+  teste:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: mostrar mensagem
+        run: echo "ola vacilao, o bagulho du wesley funcionou"
